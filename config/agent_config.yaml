@@ -1,0 +1,82 @@
+# legal-multiagent/config/agent_config.yaml
+
+agents:
+  - name: ContractsAgent
+    category: Contracts
+    description: "Specialized agent for analyzing contracts and agreements."
+    tools:
+      - Subtype Classifier
+      - Summarization
+      - Clause Analysis
+      - Risk Assessment
+      - Negotiation Points
+  
+  - name: PropertyAgent
+    category: Property
+    description: "Specialized agent for analyzing property deeds and titles."
+    tools:
+      - Subtype Classifier
+      - Summarization
+      - Clause Analysis
+      - Risk Assessment
+      - Negotiation Points
+
+  - name: CorporateAgent
+    category: Corporate
+    description: "Specialized agent for corporate documents like AoA and MoA."
+    tools:
+      - Subtype Classifier
+      - Summarization
+      - Clause Analysis
+      - Risk Assessment
+      - Negotiation Points
+
+  - name: FamilyAgent
+    category: Family
+    description: "Specialized agent for family-related documents like divorce and custody."
+    tools:
+      - Subtype Classifier
+      - Summarization
+      - Clause Analysis
+      - Risk Assessment
+      - Negotiation Points
+
+  - name: FinancialAgent
+    category: Financial
+    description: "Specialized agent for financial documents and agreements."
+    tools:
+      - Subtype Classifier
+      - Summarization
+      - Clause Analysis
+      - Risk Assessment
+      - Negotiation Points
+
+  - name: LitigationAgent
+    category: Litigation
+    description: "Specialized agent for legal proceedings and court documents."
+    tools:
+      - Subtype Classifier
+      - Summarization
+      - Clause Analysis
+      - Risk Assessment
+      - Negotiation Points
+
+  - name: WillsAgent
+    category: Wills & Estate
+    description: "Specialized agent for wills, trusts, and estate planning."
+    tools:
+      - Subtype Classifier
+      - Summarization
+      - Clause Analysis
+      - Risk Assessment
+      - Negotiation Points
+
+  - name: GovernmentAgent
+    category: Government
+    description: "Specialized agent for government and compliance documents."
+    tools:
+      - Subtype Classifier
+      - Summarization
+      - Clause Analysis
+      - Risk Assessment
+      - Negotiation Points
